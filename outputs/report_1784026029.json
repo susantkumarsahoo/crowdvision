@@ -1,0 +1,537 @@
+{
+  "summary": {
+    "samples": 75,
+    "avg_count": 1.0,
+    "max_count": 1,
+    "min_count": 1,
+    "std_count": 0.0,
+    "peak_time": "2026-07-14T10:47:01.079046965"
+  },
+  "history": [
+    {
+      "ts": 1784026021.079047,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026021.3186898,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026021.4096408,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026021.497305,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026021.5828881,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026021.6686656,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026021.764724,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026021.8486125,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026021.9412694,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026022.0292432,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026022.1234875,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026022.2066154,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026022.2914653,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026022.39052,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026022.4745097,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026022.5702538,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026022.6607802,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026022.752174,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026022.8412755,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026022.92827,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026023.0313163,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026023.1131475,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026023.2008862,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026023.2934241,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026023.3815744,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026023.465252,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026023.5536995,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026023.674675,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026023.7618413,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026023.865353,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026023.9518104,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026024.037161,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026024.124925,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026024.2119493,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026024.2987535,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026024.3894053,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026024.4975593,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026024.5813766,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026024.6676264,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026024.7533271,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026024.8433242,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026024.921042,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026025.0448272,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026025.1286907,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026025.20997,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026025.2874625,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026025.3656442,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026025.4595764,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026025.536266,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026025.6181436,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026025.7044568,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026025.9092503,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026026.0249622,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026026.127626,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026026.2210846,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026026.3049521,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026026.3917885,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026026.4932349,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026026.5888286,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026026.6709502,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026026.759956,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026026.853101,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026026.9373846,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026027.0233116,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026027.1159878,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026027.203433,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026027.2877738,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026027.4032805,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026027.4973354,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026027.5853655,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026027.67164,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026027.7591946,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026028.11584,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026028.5339196,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    },
+    {
+      "ts": 1784026028.944581,
+      "count": 1,
+      "mode": "body",
+      "zone::Entrance": 0,
+      "zone::Main Hall": 1
+    }
+  ]
+}

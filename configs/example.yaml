@@ -1,0 +1,26 @@
+source: "0"
+output_dir: "outputs"
+fps_limit: 15
+heatmap_decay: 0.95
+heatmap_alpha: 0.45
+report_interval_sec: 60
+smoothing_window: 5
+
+detector:
+  model_path: "yolov8n.pt"
+  head_model_path: "yolov8n.pt"
+  conf_thres: 0.35
+  iou_thres: 0.45
+  device: "cpu"
+  imgsz: 640
+  person_class_id: 0
+  dense_switch_threshold: 25
+  high_density_imgsz: 960
+
+zones:
+  - name: "Entrance"
+    polygon: [[0, 0], [320, 0], [320, 480], [0, 480]]
+    capacity: 15
+  - name: "Main Hall"
+    polygon: [[320, 0], [640, 0], [640, 480], [320, 480]]
+    capacity: 40
